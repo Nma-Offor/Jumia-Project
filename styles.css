@@ -1,0 +1,315 @@
+body{
+    background-color: rgb(244, 241, 241);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header-container {
+    background-color: white;
+    width: 100%;
+    height: 100px;
+   display: flex;
+   justify-content:space-around;
+   gap: 50px;
+   align-items: center;
+   padding-left: 100px;
+   margin-left: -7px;
+   margin-top: 20px;
+  
+}
+
+.search-container {
+        border: 2px solid;
+        border-radius: 10px;
+        width: 50%;
+        height: 35px;
+        display: flex;
+        justify-content: space-between;
+    
+}
+
+.search-input {
+   width: 550px;
+   height: 30px;
+   border: none;
+   border-radius: 20px;
+}
+
+.button-search {
+    background-color: orange;
+    border: none;
+    height: 35px;
+    width: 80px;
+    border-radius: 5px;
+    margin-left: -45px;
+}
+
+.links {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-right: 300px;  
+}
+
+.account {
+    border: none;
+}
+
+.parent-div {
+    width: 90%;
+    height: 400px;
+    margin-right: 500px;
+    margin-left: 120px;
+    margin-top: 20px;
+    font-size: 12px;
+    display: flex;
+    flex-direction: row;
+}
+
+.product-div {
+    margin-bottom: 70px;
+    height: 395px;
+    background-color: white;
+
+}
+
+.product > li {
+    margin-bottom: 10px;
+    display: flex;
+    gap: 20px;
+}
+
+.product {
+    list-style: none;
+    /* background-color: white; */
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    height: 390px;
+    padding: 0;
+    padding-left: 10px;
+    padding-top: 10px;
+    font-size: medium;
+}
+
+.hero-image {
+    margin-left: 10px;
+
+}
+
+.call-to-order {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 10px 30px;
+    height: 150px;
+    width: 250px;
+    font-size: large;
+    margin: 0 0 20px 20px;
+}
+
+.call-to-order span {
+    margin-bottom: 15px;
+}
+
+.jumia-force {
+   margin-top: 55px;
+   width: 320px;
+   height: 200px;
+   margin-left: -38px;
+}
+
+.slide-container {
+    width: 90%;
+    height: 200px;
+    margin-left: 120px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    gap: 5px;
+   
+    background-color: white;
+    
+}
+
+.product-images img {
+   width: 150px;
+   height: 140px;
+   margin-top: 10px;
+
+}
+
+.flash-sales {
+    background-color: red;
+    
+    margin-top: 5px;
+    width: 90%;
+    margin-left: 120px;
+    margin-top: 10px;
+}
+
+.flash-sales-container{
+    display: flex;
+    justify-content: space-around;
+}
+
+.second-product {
+    width: 90%;
+    height: 200px;
+    margin-left: 120px;
+    margin-top: 10px;
+    
+}
+
+.images-second img {
+    width: 200px;
+    height:150px; 
+}
+
+.images-second {
+    display: flex;
+    justify-content: space-around;
+}
+
+.third-page {
+    background-color: #e8e825;
+    margin-top: 380px;
+    width: 90%;
+    height: 50px;
+    margin-left: 120px;
+    
+}
+
+.yellow-image {
+    width: 90%;
+    height: 220px;
+    margin-left: 120px;
+}
+
+.yellow-image-2 img {
+    width: 200px;
+    height:150px; 
+}
+
+.yellow-image-2 {
+display: flex;
+justify-content: space-around;
+margin-top: 10px;
+}
+
+.third-page-2 {
+    background-color: #e8e825;
+    width: 90%;
+    height: 50px;
+    margin-left: 120px;
+    margin-top: -30px;
+    margin-bottom: 100px;
+}
+
+.yellow-images- {
+    width: 90%;
+    height: 220px;
+    margin-left: 120px;
+    margin-top: -90px;
+}
+
+.yellow-image-22 img {
+    width: 200px;
+    height:150px; 
+}
+
+.yellow-image-22 {
+display: flex;
+justify-content: space-around;
+}
+
+.fourth-image img {
+width: 90%;
+height: 400px;
+margin-left:120px;
+margin-bottom: 30px;
+}
+
+.footer-container {
+    background-color: rgb(24, 23, 23);
+    height: 280px;
+    margin-left: 110px;
+    margin-top: -20px;
+    width: 90%;
+}
+
+.footer-logo img {
+    width: 150px;
+    margin-left: 20px;
+    margin-bottom: 40px;
+    margin-top:50px;
+
+}
+
+.last-span {
+    color: orange;
+}
+
+.subcribe-button {
+    height: 30px;
+    border: white solid;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+}
+
+.input-type {
+    height:30px;
+    width: 300px;
+}
+
+.jumia-footer {
+    color: white;
+    margin-left: 25%;
+    margin-top: -90px;
+    width: 650px;
+}
+
+.download-jumia {
+    color: white ;
+    margin-left: 1100px;
+    margin-bottom: 50%;
+    margin-top: -12%;
+}
+
+.last-div {
+    display: flex;
+    flex-direction: row;
+    color: white;
+    justify-content: space-around;
+    background-color: rgb(83, 81, 81);
+    width: 90%;
+    margin-left: 110px;
+    font-size: small;
+    height: 400px;
+}
+
+.last-div li {
+    list-style: none;
+} 
+
+.join-us {
+    margin-left: 40px;
+    display: flex;
+    gap: 10px;
+    margin-bottom: -80px;
+    margin-top: 30px;
+}
+
+.join-us img {
+    width: 20px;
+    height: 20px;
+}
+
+.payment-methods img {
+   margin-left: 5px;
+}
+
+.payment-methods {
+    margin-left: 40px;
+}
